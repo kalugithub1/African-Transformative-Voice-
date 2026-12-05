@@ -447,11 +447,11 @@ const About = () => {
                 transition={{ duration: 0.5, delay: index * 0.1 }}
                 className="bg-card rounded-xl overflow-hidden shadow-lg text-center flex-shrink-0 w-64 sm:w-72 lg:w-80"
               >
-                <div className="h-48 sm:h-52 lg:h-56 bg-muted overflow-hidden">
+                <div className="h-64 sm:h-72 lg:h-80 bg-muted overflow-hidden">
                   <img
                     src={member.image}
                     alt={member.name}
-                    className="w-full h-full object-cover"
+                    className="w-full h-full object-cover object-top"
                   />
                 </div>
                 <div className="p-5">
