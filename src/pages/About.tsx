@@ -23,7 +23,7 @@ import teamAluong from "@/assets/team-Aluong.jpg";
 import boardAndhira from "@/assets/board-andhira.jpg";
 import boardDivine from "@/assets/board-divine.jpeg";
 import boardNicholas from "@/assets/board-nicholas.jpg";
-import boardRuth from "@assets/board-ruth.jpeg";
+import boardRuth from "@/assets/board-ruth.jpeg";
 
 const objectives = [
   "To increase access to quality education to the children from disadvantaged backgrounds.",
